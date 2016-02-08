@@ -2,7 +2,7 @@
 ## Ubuntu
 `sudo apt-get install git cmake g++`
 
-`sudo apt-get install libsodium-dev`, if libsodium-dev is accessible for you from apt, otherwise [see](#compile--install-libsodium).
+`sudo apt-get install libsodium-dev`, if libsodium-dev is accessible for you from apt, otherwise [see howto build libsodium](#compile--install-libsodium-from-source).
 
 ## Compile & Install libsodium from source
 ```
@@ -29,7 +29,7 @@ git checkout develop # the most fresh but unstable version
 # Compile
 ```
 ~/2tox/ $ mkdir build && cd build
-~/2tox/build $ cmake ..
+~/2tox/build $ cmake .. -DCMAKE_PREFIX_PATH=${DEPS_PREFIX_PATH} # no need to add -DCMAKE_PREFIX_PATH if libsodium is installed by your package manager
 ~/2tox/build $ make -j4 # or `cmake --build .` if you don't have make utility installed in your system
 ~/2tox/build $ make check # or `cmake --build . --target check`
 ```
