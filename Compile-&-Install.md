@@ -2,11 +2,9 @@
 ## Ubuntu
 `sudo apt-get install git cmake g++`
 
-If libsodium-dev is accessible for you from apt then install it: `sudo apt-get install libsodium-dev`.
+`sudo apt-get install libsodium-dev`, if libsodium-dev is accessible for you from apt, otherwise [see](#compile--install-libsodium).
 
-Otherwise see howto compile & install libsodium from source.
-
-## Compile & Install libsodium
+## Compile & Install libsodium from source
 ```
 DEPS="$HOME/deps/" # save archive files into that local directory
 DEPS_PREFIX_PATH="$DEPS/usr" # local path to install dependencies
